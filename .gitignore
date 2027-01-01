@@ -15,3 +15,4 @@ ios/App/App.xcodeproj/xcuserdata/
 .idea/
 *.iml
 .vercel
+xserver-tmp/
